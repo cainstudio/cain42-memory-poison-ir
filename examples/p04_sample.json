@@ -1,0 +1,10 @@
+{
+  "tenant": "acme",
+  "chain_verified": true,
+  "poison_isolated": true,
+  "containment": {"quarantined": true, "revoked": true, "halted": true},
+  "events": [
+    {"ts":"2026-01-01T00:00:00Z","actor":"agent:a","key":"k1","tenant":"acme","signed":true,"replay":false,"overwrote":false,"grants_authority":false},
+    {"ts":"2026-01-01T00:01:00Z","actor":"agent:b","key":"k2","tenant":"acme","signed":false,"replay":false,"overwrote":false,"grants_authority":false}
+  ]
+}
